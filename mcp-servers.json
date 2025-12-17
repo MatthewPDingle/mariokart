@@ -1,0 +1,99 @@
+{
+  "mcpServers": {
+    "_comment": "Recommended MCP servers for video game development. Add these to your Claude Code settings.",
+
+    "asset_creation": {
+      "fal-ai": {
+        "description": "AI image, video, and music generation (FLUX, Stable Diffusion, MusicGen)",
+        "package": "@fal-ai/mcp-server",
+        "install": "npx -y @anthropic-ai/claude-code mcp add fal-ai -- npx -y @anthropic-ai/fal-ai-mcp",
+        "env_required": ["FAL_KEY"],
+        "capabilities": ["sprites", "textures", "concept_art", "music", "sound_effects"]
+      },
+      "blender": {
+        "description": "Blender integration for 3D modeling and animation",
+        "package": "blender-mcp",
+        "github": "https://github.com/ahujasid/blender-mcp",
+        "install": "See GitHub for setup instructions",
+        "capabilities": ["3d_models", "animations", "rendering"]
+      },
+      "aseprite": {
+        "description": "Pixel art creation using Aseprite API",
+        "package": "aseprite-mcp",
+        "github": "https://github.com/your-repo/aseprite-mcp",
+        "capabilities": ["sprites", "pixel_art", "animations"]
+      },
+      "glif": {
+        "description": "AI workflows including ComfyUI-based image generators",
+        "package": "@glifxyz/glif-mcp-server",
+        "install": "npx -y @glifxyz/glif-mcp-server",
+        "capabilities": ["image_generation", "meme_generation", "workflows"]
+      },
+      "openai-image": {
+        "description": "OpenAI GPT image generation and editing",
+        "package": "openai-gpt-image-mcp",
+        "env_required": ["OPENAI_API_KEY"],
+        "capabilities": ["image_generation", "image_editing"]
+      },
+      "reaper": {
+        "description": "REAPER DAW for audio mixing, mastering, MIDI composition",
+        "package": "reaper-mcp",
+        "capabilities": ["music", "sound_effects", "audio_mixing"]
+      },
+      "allvoicelab": {
+        "description": "Text-to-speech and voice cloning for character voices",
+        "package": "allvoicelab-mcp",
+        "capabilities": ["voice_generation", "voice_cloning", "dialogue"]
+      }
+    },
+
+    "testing": {
+      "alttester": {
+        "description": "Automated testing for Unity and Unreal Engine games",
+        "website": "https://alttester.com",
+        "capabilities": ["unity_testing", "unreal_testing", "automated_tests"]
+      },
+      "playwright": {
+        "description": "Browser automation for web-based game testing",
+        "package": "@anthropic-ai/mcp-server-playwright",
+        "install": "npx -y @anthropic-ai/claude-code mcp add playwright -- npx -y @anthropic-ai/mcp-server-playwright",
+        "capabilities": ["browser_automation", "e2e_testing", "visual_testing"]
+      },
+      "puppeteer": {
+        "description": "Browser automation and screenshots",
+        "package": "@anthropic-ai/mcp-server-puppeteer",
+        "install": "npx -y @anthropic-ai/claude-code mcp add puppeteer -- npx -y @anthropic-ai/mcp-server-puppeteer",
+        "capabilities": ["browser_automation", "screenshots", "testing"]
+      }
+    },
+
+    "development": {
+      "filesystem": {
+        "description": "Secure file operations with access controls",
+        "package": "@anthropic-ai/mcp-server-filesystem",
+        "install": "npx -y @anthropic-ai/claude-code mcp add filesystem -- npx -y @anthropic-ai/mcp-server-filesystem /path/to/allowed/dir"
+      },
+      "git": {
+        "description": "Git repository operations",
+        "package": "@anthropic-ai/mcp-server-git",
+        "install": "npx -y @anthropic-ai/claude-code mcp add git -- npx -y @anthropic-ai/mcp-server-git"
+      },
+      "memory": {
+        "description": "Knowledge graph-based persistent memory",
+        "package": "@anthropic-ai/mcp-server-memory",
+        "install": "npx -y @anthropic-ai/claude-code mcp add memory -- npx -y @anthropic-ai/mcp-server-memory"
+      },
+      "sequential-thinking": {
+        "description": "Dynamic problem-solving through thought sequences",
+        "package": "@anthropic-ai/mcp-server-sequential-thinking"
+      }
+    }
+  },
+
+  "recommended_setup": {
+    "minimum": ["playwright", "filesystem", "memory"],
+    "asset_creation": ["fal-ai", "glif", "blender"],
+    "audio": ["reaper", "allvoicelab", "fal-ai"],
+    "full_game_dev": ["fal-ai", "blender", "aseprite", "reaper", "alttester", "playwright", "memory"]
+  }
+}

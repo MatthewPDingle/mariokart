@@ -1,0 +1,33 @@
+{
+  "project": "mariokart",
+  "description": "Mario Kart video game project",
+  "lastUpdated": "",
+  "features": [
+    {
+      "id": "F001",
+      "name": "Project Setup",
+      "description": "Initialize project with best practices for long-running agent development",
+      "status": "in_progress",
+      "priority": "high",
+      "dependencies": [],
+      "acceptanceCriteria": [
+        "Git repository initialized",
+        "Feature tracking system in place",
+        "Progress logging configured",
+        "Init script created and working"
+      ],
+      "testsPassing": false,
+      "notes": ""
+    }
+  ],
+  "rules": {
+    "warning": "It is unacceptable to remove or edit tests because this could lead to missing or buggy functionality.",
+    "workflow": [
+      "Work on ONE feature at a time",
+      "Run end-to-end tests before marking feature complete",
+      "Create git commit with descriptive message after each feature",
+      "Update this file with pass/fail status",
+      "Document progress in claude-progress.txt"
+    ]
+  }
+}
